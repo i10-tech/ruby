@@ -54,7 +54,7 @@ jobs:
     timeout-minutes: 15
     concurrency: publish
     permissions:
-      contents: read
+      contents: write # pushes the version's tag
       id-token: write
     steps:
       - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7
@@ -76,4 +76,8 @@ jobs:
             *) echo "::error::RubyGems answered ${status} for i10 ${version}"; exit 1 ;;
           esac
       - if: steps.rubygems.outputs.new == 'true'
-        uses: rubygems/release-gem@5c53f5308233b7c0f47411f0471b3faae6fa57b2 # v1.4.2
+        run: bundle install --jobs=2
+      - if: steps.rubygems.outputs.new == 'true'
+        uses: rubygems/release-gem@2654a0fe0dc39725c07fe84d7fe863a084f2424e # v1.5.0
+        with:
+          owner: "259864" # The RubyGems account that owns the gem, needed for its first version
