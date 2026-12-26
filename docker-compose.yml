@@ -1,0 +1,10 @@
+version: '2'
+
+services:
+  app:
+    build: .
+    command: sleep infinity
+    volumes:
+      - .:/app
+    environment:
+      I10_API_KEY: ${I10_API_KEY}

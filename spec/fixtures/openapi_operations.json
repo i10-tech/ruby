@@ -1,0 +1,1620 @@
+{
+  "GET /api-keys": {
+    "method": "GET",
+    "path": "/api-keys",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /api-keys": {
+    "method": "POST",
+    "path": "/api-keys",
+    "query_params": [],
+    "body_fields": [
+      "domain_id",
+      "name",
+      "permission"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "PATCH /api-keys/{api_key_id}": {
+    "method": "PATCH",
+    "path": "/api-keys/{api_key_id}",
+    "query_params": [],
+    "body_fields": [
+      "name"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "DELETE /api-keys/{api_key_id}": {
+    "method": "DELETE",
+    "path": "/api-keys/{api_key_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /audiences": {
+    "method": "GET",
+    "path": "/audiences",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /audiences": {
+    "method": "POST",
+    "path": "/audiences",
+    "query_params": [],
+    "body_fields": [
+      "name"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /audiences/{id}": {
+    "method": "GET",
+    "path": "/audiences/{id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "DELETE /audiences/{id}": {
+    "method": "DELETE",
+    "path": "/audiences/{id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /automations": {
+    "method": "GET",
+    "path": "/automations",
+    "query_params": [
+      "after",
+      "before",
+      "limit",
+      "status"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /automations": {
+    "method": "POST",
+    "path": "/automations",
+    "query_params": [],
+    "body_fields": [
+      "connections",
+      "name",
+      "status",
+      "steps"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /automations/{automation_id}": {
+    "method": "GET",
+    "path": "/automations/{automation_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "PATCH /automations/{automation_id}": {
+    "method": "PATCH",
+    "path": "/automations/{automation_id}",
+    "query_params": [],
+    "body_fields": [
+      "connections",
+      "name",
+      "status",
+      "steps"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "DELETE /automations/{automation_id}": {
+    "method": "DELETE",
+    "path": "/automations/{automation_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /automations/{automation_id}/duplicate": {
+    "method": "POST",
+    "path": "/automations/{automation_id}/duplicate",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /automations/{automation_id}/runs": {
+    "method": "GET",
+    "path": "/automations/{automation_id}/runs",
+    "query_params": [
+      "after",
+      "before",
+      "limit",
+      "status"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /automations/{automation_id}/runs/{run_id}": {
+    "method": "GET",
+    "path": "/automations/{automation_id}/runs/{run_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /automations/{automation_id}/runs/{run_id}/cancel": {
+    "method": "POST",
+    "path": "/automations/{automation_id}/runs/{run_id}/cancel",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /automations/{automation_id}/runs/{run_id}/retry": {
+    "method": "POST",
+    "path": "/automations/{automation_id}/runs/{run_id}/retry",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /automations/{automation_id}/stop": {
+    "method": "POST",
+    "path": "/automations/{automation_id}/stop",
+    "query_params": [],
+    "body_fields": [
+      "drain"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /broadcasts": {
+    "method": "GET",
+    "path": "/broadcasts",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /broadcasts": {
+    "method": "POST",
+    "path": "/broadcasts",
+    "query_params": [],
+    "body_fields": [
+      "audience_id",
+      "from",
+      "html",
+      "name",
+      "preview_text",
+      "reply_to",
+      "scheduled_at",
+      "segment_id",
+      "send",
+      "subject",
+      "text",
+      "topic_id"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /broadcasts/{id}": {
+    "method": "GET",
+    "path": "/broadcasts/{id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "PATCH /broadcasts/{id}": {
+    "method": "PATCH",
+    "path": "/broadcasts/{id}",
+    "query_params": [],
+    "body_fields": [
+      "audience_id",
+      "from",
+      "html",
+      "name",
+      "preview_text",
+      "reply_to",
+      "segment_id",
+      "subject",
+      "text",
+      "topic_id"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "DELETE /broadcasts/{id}": {
+    "method": "DELETE",
+    "path": "/broadcasts/{id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /broadcasts/{id}/cancel": {
+    "method": "POST",
+    "path": "/broadcasts/{id}/cancel",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /broadcasts/{id}/clicked-links": {
+    "method": "GET",
+    "path": "/broadcasts/{id}/clicked-links",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /broadcasts/{id}/duplicate": {
+    "method": "POST",
+    "path": "/broadcasts/{id}/duplicate",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /broadcasts/{id}/recipients": {
+    "method": "GET",
+    "path": "/broadcasts/{id}/recipients",
+    "query_params": [
+      "after",
+      "before",
+      "bounce_type",
+      "email",
+      "limit",
+      "type"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /broadcasts/{id}/send": {
+    "method": "POST",
+    "path": "/broadcasts/{id}/send",
+    "query_params": [],
+    "body_fields": [
+      "scheduled_at"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /contact-properties": {
+    "method": "GET",
+    "path": "/contact-properties",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /contact-properties": {
+    "method": "POST",
+    "path": "/contact-properties",
+    "query_params": [],
+    "body_fields": [
+      "fallback_value",
+      "key",
+      "type"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /contact-properties/{id}": {
+    "method": "GET",
+    "path": "/contact-properties/{id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "PATCH /contact-properties/{id}": {
+    "method": "PATCH",
+    "path": "/contact-properties/{id}",
+    "query_params": [],
+    "body_fields": [
+      "fallback_value"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "DELETE /contact-properties/{id}": {
+    "method": "DELETE",
+    "path": "/contact-properties/{id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /contacts": {
+    "method": "GET",
+    "path": "/contacts",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /contacts": {
+    "method": "POST",
+    "path": "/contacts",
+    "query_params": [],
+    "body_fields": [
+      "audience_id",
+      "email",
+      "first_name",
+      "last_name",
+      "properties",
+      "segments",
+      "topics",
+      "unsubscribed"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /contacts/imports": {
+    "method": "GET",
+    "path": "/contacts/imports",
+    "query_params": [
+      "after",
+      "before",
+      "limit",
+      "status"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /contacts/imports": {
+    "method": "POST",
+    "path": "/contacts/imports",
+    "query_params": [],
+    "body_fields": [
+      "column_map",
+      "file",
+      "on_conflict",
+      "segments",
+      "topics"
+    ],
+    "body_is_array": false,
+    "body_type": "multipart/form-data"
+  },
+  "GET /contacts/imports/{id}": {
+    "method": "GET",
+    "path": "/contacts/imports/{id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /contacts/{contact_id}/segments": {
+    "method": "GET",
+    "path": "/contacts/{contact_id}/segments",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /contacts/{contact_id}/segments/{segment_id}": {
+    "method": "POST",
+    "path": "/contacts/{contact_id}/segments/{segment_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "DELETE /contacts/{contact_id}/segments/{segment_id}": {
+    "method": "DELETE",
+    "path": "/contacts/{contact_id}/segments/{segment_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /contacts/{contact_id}/topics": {
+    "method": "GET",
+    "path": "/contacts/{contact_id}/topics",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "PATCH /contacts/{contact_id}/topics": {
+    "method": "PATCH",
+    "path": "/contacts/{contact_id}/topics",
+    "query_params": [],
+    "body_fields": [
+      "id",
+      "subscription"
+    ],
+    "body_is_array": true,
+    "body_type": "application/json"
+  },
+  "GET /contacts/{id}": {
+    "method": "GET",
+    "path": "/contacts/{id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "PATCH /contacts/{id}": {
+    "method": "PATCH",
+    "path": "/contacts/{id}",
+    "query_params": [],
+    "body_fields": [
+      "email",
+      "first_name",
+      "last_name",
+      "properties",
+      "unsubscribed"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "DELETE /contacts/{id}": {
+    "method": "DELETE",
+    "path": "/contacts/{id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /domains": {
+    "method": "GET",
+    "path": "/domains",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /domains": {
+    "method": "POST",
+    "path": "/domains",
+    "query_params": [],
+    "body_fields": [
+      "capabilities",
+      "click_tracking",
+      "custom_return_path",
+      "name",
+      "open_tracking",
+      "region",
+      "tls",
+      "tracking_subdomain"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "POST /domains/claim": {
+    "method": "POST",
+    "path": "/domains/claim",
+    "query_params": [],
+    "body_fields": [
+      "click_tracking",
+      "custom_return_path",
+      "name",
+      "open_tracking",
+      "region",
+      "tracking_subdomain"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /domains/{domain_id}": {
+    "method": "GET",
+    "path": "/domains/{domain_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "PATCH /domains/{domain_id}": {
+    "method": "PATCH",
+    "path": "/domains/{domain_id}",
+    "query_params": [],
+    "body_fields": [
+      "capabilities",
+      "click_tracking",
+      "open_tracking",
+      "tls",
+      "tracking_subdomain"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "DELETE /domains/{domain_id}": {
+    "method": "DELETE",
+    "path": "/domains/{domain_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /domains/{domain_id}/claim": {
+    "method": "GET",
+    "path": "/domains/{domain_id}/claim",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /domains/{domain_id}/claim/verify": {
+    "method": "POST",
+    "path": "/domains/{domain_id}/claim/verify",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /domains/{domain_id}/connect-link": {
+    "method": "GET",
+    "path": "/domains/{domain_id}/connect-link",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /domains/{domain_id}/forge": {
+    "method": "POST",
+    "path": "/domains/{domain_id}/forge",
+    "query_params": [],
+    "body_fields": [
+      "custom_return_path"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "POST /domains/{domain_id}/verify": {
+    "method": "POST",
+    "path": "/domains/{domain_id}/verify",
+    "query_params": [],
+    "body_fields": [
+      "scope"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /emails": {
+    "method": "GET",
+    "path": "/emails",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /emails": {
+    "method": "POST",
+    "path": "/emails",
+    "query_params": [],
+    "body_fields": [
+      "attachments",
+      "bcc",
+      "cc",
+      "from",
+      "headers",
+      "html",
+      "reply_to",
+      "scheduled_at",
+      "subject",
+      "tags",
+      "template",
+      "text",
+      "to",
+      "topic_id"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "POST /emails/batch": {
+    "method": "POST",
+    "path": "/emails/batch",
+    "query_params": [],
+    "body_fields": [
+      "attachments",
+      "bcc",
+      "cc",
+      "from",
+      "headers",
+      "html",
+      "reply_to",
+      "scheduled_at",
+      "subject",
+      "tags",
+      "template",
+      "text",
+      "to",
+      "topic_id"
+    ],
+    "body_is_array": true,
+    "body_type": "application/json"
+  },
+  "GET /emails/metrics": {
+    "method": "GET",
+    "path": "/emails/metrics",
+    "query_params": [
+      "broadcast_id",
+      "dimensions",
+      "domain_id",
+      "email_id",
+      "end_date",
+      "granularity",
+      "metrics",
+      "start_date",
+      "timezone"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /emails/receiving": {
+    "method": "GET",
+    "path": "/emails/receiving",
+    "query_params": [
+      "after",
+      "before",
+      "end_date",
+      "limit",
+      "start_date",
+      "to"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /emails/receiving/{email_id}": {
+    "method": "GET",
+    "path": "/emails/receiving/{email_id}",
+    "query_params": [
+      "html_format"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /emails/receiving/{email_id}/attachments": {
+    "method": "GET",
+    "path": "/emails/receiving/{email_id}/attachments",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /emails/receiving/{email_id}/attachments/{attachment_id}": {
+    "method": "GET",
+    "path": "/emails/receiving/{email_id}/attachments/{attachment_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /emails/{email_id}": {
+    "method": "GET",
+    "path": "/emails/{email_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "PATCH /emails/{email_id}": {
+    "method": "PATCH",
+    "path": "/emails/{email_id}",
+    "query_params": [],
+    "body_fields": [
+      "scheduled_at"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /emails/{email_id}/attachments": {
+    "method": "GET",
+    "path": "/emails/{email_id}/attachments",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /emails/{email_id}/attachments/{attachment_id}": {
+    "method": "GET",
+    "path": "/emails/{email_id}/attachments/{attachment_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /emails/{email_id}/cancel": {
+    "method": "POST",
+    "path": "/emails/{email_id}/cancel",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /emails/{email_id}/share": {
+    "method": "POST",
+    "path": "/emails/{email_id}/share",
+    "query_params": [],
+    "body_fields": [
+      "expires_in"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /events": {
+    "method": "GET",
+    "path": "/events",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /events": {
+    "method": "POST",
+    "path": "/events",
+    "query_params": [],
+    "body_fields": [
+      "name",
+      "schema"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "POST /events/send": {
+    "method": "POST",
+    "path": "/events/send",
+    "query_params": [],
+    "body_fields": [
+      "contact_id",
+      "email",
+      "event",
+      "payload"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /events/{identifier}": {
+    "method": "GET",
+    "path": "/events/{identifier}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "PATCH /events/{identifier}": {
+    "method": "PATCH",
+    "path": "/events/{identifier}",
+    "query_params": [],
+    "body_fields": [
+      "schema"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "DELETE /events/{identifier}": {
+    "method": "DELETE",
+    "path": "/events/{identifier}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /inboxes": {
+    "method": "GET",
+    "path": "/inboxes",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /inboxes": {
+    "method": "POST",
+    "path": "/inboxes",
+    "query_params": [],
+    "body_fields": [
+      "email_address",
+      "forwarding",
+      "from_name",
+      "name"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /inboxes/{inbox_id}": {
+    "method": "GET",
+    "path": "/inboxes/{inbox_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "PATCH /inboxes/{inbox_id}": {
+    "method": "PATCH",
+    "path": "/inboxes/{inbox_id}",
+    "query_params": [],
+    "body_fields": [
+      "from_name",
+      "name"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "DELETE /inboxes/{inbox_id}": {
+    "method": "DELETE",
+    "path": "/inboxes/{inbox_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /inboxes/{inbox_id}/agent": {
+    "method": "GET",
+    "path": "/inboxes/{inbox_id}/agent",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "PATCH /inboxes/{inbox_id}/agent": {
+    "method": "PATCH",
+    "path": "/inboxes/{inbox_id}/agent",
+    "query_params": [],
+    "body_fields": [
+      "actions",
+      "instructions",
+      "tone"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /inboxes/{inbox_id}/drafts": {
+    "method": "GET",
+    "path": "/inboxes/{inbox_id}/drafts",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /inboxes/{inbox_id}/drafts": {
+    "method": "POST",
+    "path": "/inboxes/{inbox_id}/drafts",
+    "query_params": [],
+    "body_fields": [
+      "attachments",
+      "bcc",
+      "cc",
+      "html",
+      "reply_to_email_id",
+      "subject",
+      "text",
+      "thread_id",
+      "to"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /inboxes/{inbox_id}/drafts/{draft_id}": {
+    "method": "GET",
+    "path": "/inboxes/{inbox_id}/drafts/{draft_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "PATCH /inboxes/{inbox_id}/drafts/{draft_id}": {
+    "method": "PATCH",
+    "path": "/inboxes/{inbox_id}/drafts/{draft_id}",
+    "query_params": [],
+    "body_fields": [
+      "attachments",
+      "bcc",
+      "cc",
+      "html",
+      "subject",
+      "text",
+      "to"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "DELETE /inboxes/{inbox_id}/drafts/{draft_id}": {
+    "method": "DELETE",
+    "path": "/inboxes/{inbox_id}/drafts/{draft_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /inboxes/{inbox_id}/drafts/{draft_id}/send": {
+    "method": "POST",
+    "path": "/inboxes/{inbox_id}/drafts/{draft_id}/send",
+    "query_params": [],
+    "body_fields": [
+      "headers"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /inboxes/{inbox_id}/labels": {
+    "method": "GET",
+    "path": "/inboxes/{inbox_id}/labels",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /inboxes/{inbox_id}/labels": {
+    "method": "POST",
+    "path": "/inboxes/{inbox_id}/labels",
+    "query_params": [],
+    "body_fields": [
+      "color",
+      "name"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "PATCH /inboxes/{inbox_id}/labels/{label_id}": {
+    "method": "PATCH",
+    "path": "/inboxes/{inbox_id}/labels/{label_id}",
+    "query_params": [],
+    "body_fields": [
+      "color",
+      "name"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "DELETE /inboxes/{inbox_id}/labels/{label_id}": {
+    "method": "DELETE",
+    "path": "/inboxes/{inbox_id}/labels/{label_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /inboxes/{inbox_id}/threads": {
+    "method": "GET",
+    "path": "/inboxes/{inbox_id}/threads",
+    "query_params": [
+      "after",
+      "before",
+      "folders",
+      "labels",
+      "limit",
+      "read"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /inboxes/{inbox_id}/threads/search": {
+    "method": "GET",
+    "path": "/inboxes/{inbox_id}/threads/search",
+    "query_params": [
+      "after",
+      "bcc",
+      "before",
+      "cc",
+      "end_date",
+      "folders",
+      "from",
+      "has_attachment",
+      "labels",
+      "limit",
+      "query",
+      "read",
+      "start_date",
+      "to"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /inboxes/{inbox_id}/threads/{thread_id}": {
+    "method": "GET",
+    "path": "/inboxes/{inbox_id}/threads/{thread_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "PATCH /inboxes/{inbox_id}/threads/{thread_id}": {
+    "method": "PATCH",
+    "path": "/inboxes/{inbox_id}/threads/{thread_id}",
+    "query_params": [],
+    "body_fields": [
+      "folder",
+      "read"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "DELETE /inboxes/{inbox_id}/threads/{thread_id}": {
+    "method": "DELETE",
+    "path": "/inboxes/{inbox_id}/threads/{thread_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /inboxes/{inbox_id}/threads/{thread_id}/emails": {
+    "method": "GET",
+    "path": "/inboxes/{inbox_id}/threads/{thread_id}/emails",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /inboxes/{inbox_id}/threads/{thread_id}/emails/{email_id}": {
+    "method": "GET",
+    "path": "/inboxes/{inbox_id}/threads/{thread_id}/emails/{email_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /inboxes/{inbox_id}/threads/{thread_id}/emails/{email_id}/forward": {
+    "method": "POST",
+    "path": "/inboxes/{inbox_id}/threads/{thread_id}/emails/{email_id}/forward",
+    "query_params": [],
+    "body_fields": [
+      "attachments",
+      "bcc",
+      "cc",
+      "headers",
+      "html",
+      "subject",
+      "text",
+      "to"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "POST /inboxes/{inbox_id}/threads/{thread_id}/emails/{email_id}/reply": {
+    "method": "POST",
+    "path": "/inboxes/{inbox_id}/threads/{thread_id}/emails/{email_id}/reply",
+    "query_params": [],
+    "body_fields": [
+      "attachments",
+      "bcc",
+      "cc",
+      "headers",
+      "html",
+      "reply_all",
+      "subject",
+      "text"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "POST /inboxes/{inbox_id}/threads/{thread_id}/labels": {
+    "method": "POST",
+    "path": "/inboxes/{inbox_id}/threads/{thread_id}/labels",
+    "query_params": [],
+    "body_fields": [
+      "labels"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "PUT /inboxes/{inbox_id}/threads/{thread_id}/labels": {
+    "method": "PUT",
+    "path": "/inboxes/{inbox_id}/threads/{thread_id}/labels",
+    "query_params": [],
+    "body_fields": [
+      "labels"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "DELETE /inboxes/{inbox_id}/threads/{thread_id}/labels/{label_id}": {
+    "method": "DELETE",
+    "path": "/inboxes/{inbox_id}/threads/{thread_id}/labels/{label_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /logs": {
+    "method": "GET",
+    "path": "/logs",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /logs/{log_id}": {
+    "method": "GET",
+    "path": "/logs/{log_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /oauth/grants": {
+    "method": "GET",
+    "path": "/oauth/grants",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "DELETE /oauth/grants/{oauth_grant_id}": {
+    "method": "DELETE",
+    "path": "/oauth/grants/{oauth_grant_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /security-checks": {
+    "method": "GET",
+    "path": "/security-checks",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /security-checks/recheck": {
+    "method": "POST",
+    "path": "/security-checks/recheck",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /security-checks/{security_check_id}": {
+    "method": "GET",
+    "path": "/security-checks/{security_check_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /security-checks/{security_check_id}/findings": {
+    "method": "GET",
+    "path": "/security-checks/{security_check_id}/findings",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /segments": {
+    "method": "GET",
+    "path": "/segments",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /segments": {
+    "method": "POST",
+    "path": "/segments",
+    "query_params": [],
+    "body_fields": [
+      "audience_id",
+      "filter",
+      "name"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /segments/{id}": {
+    "method": "GET",
+    "path": "/segments/{id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "PATCH /segments/{id}": {
+    "method": "PATCH",
+    "path": "/segments/{id}",
+    "query_params": [],
+    "body_fields": [
+      "name"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "DELETE /segments/{id}": {
+    "method": "DELETE",
+    "path": "/segments/{id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /segments/{id}/contacts": {
+    "method": "GET",
+    "path": "/segments/{id}/contacts",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /suppressions": {
+    "method": "GET",
+    "path": "/suppressions",
+    "query_params": [
+      "after",
+      "before",
+      "limit",
+      "origin"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /suppressions": {
+    "method": "POST",
+    "path": "/suppressions",
+    "query_params": [],
+    "body_fields": [
+      "email"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "POST /suppressions/batch/add": {
+    "method": "POST",
+    "path": "/suppressions/batch/add",
+    "query_params": [],
+    "body_fields": [
+      "emails"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "POST /suppressions/batch/remove": {
+    "method": "POST",
+    "path": "/suppressions/batch/remove",
+    "query_params": [],
+    "body_fields": [
+      "emails",
+      "ids"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /suppressions/{suppression}": {
+    "method": "GET",
+    "path": "/suppressions/{suppression}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "DELETE /suppressions/{suppression}": {
+    "method": "DELETE",
+    "path": "/suppressions/{suppression}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /templates": {
+    "method": "GET",
+    "path": "/templates",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /templates": {
+    "method": "POST",
+    "path": "/templates",
+    "query_params": [],
+    "body_fields": [
+      "alias",
+      "from",
+      "html",
+      "name",
+      "reply_to",
+      "subject",
+      "text",
+      "variables"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /templates/{id}": {
+    "method": "GET",
+    "path": "/templates/{id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "PATCH /templates/{id}": {
+    "method": "PATCH",
+    "path": "/templates/{id}",
+    "query_params": [],
+    "body_fields": [
+      "alias",
+      "from",
+      "html",
+      "name",
+      "reply_to",
+      "subject",
+      "text",
+      "variables"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "DELETE /templates/{id}": {
+    "method": "DELETE",
+    "path": "/templates/{id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /templates/{id}/duplicate": {
+    "method": "POST",
+    "path": "/templates/{id}/duplicate",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /templates/{id}/publish": {
+    "method": "POST",
+    "path": "/templates/{id}/publish",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /topics": {
+    "method": "GET",
+    "path": "/topics",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /topics": {
+    "method": "POST",
+    "path": "/topics",
+    "query_params": [],
+    "body_fields": [
+      "default_subscription",
+      "description",
+      "name",
+      "visibility"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /topics/{id}": {
+    "method": "GET",
+    "path": "/topics/{id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "PATCH /topics/{id}": {
+    "method": "PATCH",
+    "path": "/topics/{id}",
+    "query_params": [],
+    "body_fields": [
+      "description",
+      "name",
+      "visibility"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "DELETE /topics/{id}": {
+    "method": "DELETE",
+    "path": "/topics/{id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /usage": {
+    "method": "GET",
+    "path": "/usage",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /webhooks": {
+    "method": "GET",
+    "path": "/webhooks",
+    "query_params": [
+      "after",
+      "before",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /webhooks": {
+    "method": "POST",
+    "path": "/webhooks",
+    "query_params": [],
+    "body_fields": [
+      "endpoint",
+      "events"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "GET /webhooks/{webhook_id}": {
+    "method": "GET",
+    "path": "/webhooks/{webhook_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "PATCH /webhooks/{webhook_id}": {
+    "method": "PATCH",
+    "path": "/webhooks/{webhook_id}",
+    "query_params": [],
+    "body_fields": [
+      "endpoint",
+      "events",
+      "status"
+    ],
+    "body_is_array": false,
+    "body_type": "application/json"
+  },
+  "DELETE /webhooks/{webhook_id}": {
+    "method": "DELETE",
+    "path": "/webhooks/{webhook_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /webhooks/{webhook_id}/events": {
+    "method": "GET",
+    "path": "/webhooks/{webhook_id}/events",
+    "query_params": [
+      "after",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /webhooks/{webhook_id}/events/{event_id}": {
+    "method": "GET",
+    "path": "/webhooks/{webhook_id}/events/{event_id}",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "GET /webhooks/{webhook_id}/events/{event_id}/attempts": {
+    "method": "GET",
+    "path": "/webhooks/{webhook_id}/events/{event_id}/attempts",
+    "query_params": [
+      "after",
+      "limit"
+    ],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /webhooks/{webhook_id}/events/{event_id}/replay": {
+    "method": "POST",
+    "path": "/webhooks/{webhook_id}/events/{event_id}/replay",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  },
+  "POST /webhooks/{webhook_id}/signing-secret/rotate": {
+    "method": "POST",
+    "path": "/webhooks/{webhook_id}/signing-secret/rotate",
+    "query_params": [],
+    "body_fields": [],
+    "body_is_array": false,
+    "body_type": null
+  }
+}

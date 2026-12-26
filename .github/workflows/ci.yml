@@ -1,0 +1,81 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Ruby ${{ matrix.ruby }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        ruby:
+          - "3.2"
+          - "3.3"
+          - "3.4"
+          - "4.0"
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7
+        with:
+          persist-credentials: false
+      - uses: ruby/setup-ruby@6aaa311d81eba98ae12eaffbcb63296ace0efcde # v1
+        with:
+          ruby-version: ${{ matrix.ruby }}
+      - name: Install dependencies
+        run: bundle install --jobs=2
+      - name: RuboCop
+        run: bundle exec rubocop
+      - name: Run tests
+        run: bundle exec rake spec
+      - name: Build and smoke test gem
+        if: matrix.ruby == '3.4'
+        env:
+          GEM_HOME: /tmp/smoke
+          GEM_PATH: /tmp/smoke
+        run: |
+          rm -rf pkg
+          bundle exec rake build
+          gem install --no-document pkg/i10-*.gem
+          ruby -e 'require "i10"; puts I10::VERSION'
+
+  # Publishes to RubyGems when main has a version RubyGems does not have.
+  # Uses RubyGems trusted publishing (OIDC): configure this repository and
+  # workflow filename (ci.yml) on rubygems.org.
+  # The job runs once the repository variable PUBLISH is true.
+  publish:
+    needs: test
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && vars.PUBLISH == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency: publish
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7
+        with:
+          persist-credentials: false
+      - uses: ruby/setup-ruby@6aaa311d81eba98ae12eaffbcb63296ace0efcde # v1
+        with:
+          ruby-version: "3.4"
+      - name: Look for this version on RubyGems
+        id: rubygems
+        run: |
+          set -euo pipefail
+          version=$(ruby -Ilib -ri10/version -e 'print I10::VERSION')
+          status=$(curl -sS --retry 3 -o /dev/null -w '%{http_code}' \
+            "https://rubygems.org/api/v2/rubygems/i10/versions/${version}.json")
+          case "$status" in
+            200) echo "i10 ${version} is already on RubyGems." ;;
+            404) echo "new=true" >> "$GITHUB_OUTPUT" ;;
+            *) echo "::error::RubyGems answered ${status} for i10 ${version}"; exit 1 ;;
+          esac
+      - if: steps.rubygems.outputs.new == 'true'
+        uses: rubygems/release-gem@5c53f5308233b7c0f47411f0471b3faae6fa57b2 # v1.4.2
